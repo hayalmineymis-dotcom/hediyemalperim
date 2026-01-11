@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>senin için</title>
+  <style>
+    body {
+      background: #0f0f0f;
+      color: white;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding-top: 60px;
+    }
+
+    img {
+      width: 280px;
+      cursor: pointer;
+      display: block;
+      margin: 0 auto;
+    }
+
+    #gift_open, #pick, #text {
+      display: none;
+    }
+
+    #pick {
+      width: 220px;
+      margin-top: 20px;
+      animation: zoomIn 0.5s ease;
+    }
+
+    #text {
+      margin-top: 20px;
+      font-size: 18px;
+      font-weight: bold;
+    }
+
+    @keyframes zoomIn {
+      from { transform: scale(0); }
+      to { transform: scale(1); }
+    }
+  </style>
+</head>
+<body>
+
+  <h2>senin için küçük bir şey…</h2>
+  <p id="hint">hediyeni açmak için dokun 🎁</p>
+
+  <img id="gift_closed" src="https://i.ibb.co/CKSYNZSH/06-FF12-B2-1070-4-AFB-8-E1-B-2-F3147-C2-C538.png" onclick="openGift()">
+
+  <img id="gift_open" src="https://i.ibb.co/Qjbwxbky/6-C30-A745-2-FCA-47-E8-927-B-46-CE488-DD7-D0.png">
+
+  <img id="pick" src="https://i.ibb.co/mVHbgv80/A15-C7-B73-6321-481-C-9-ED9-2-ABBE218-E88-F.png">
+
+  <div id="text">bu penanın gerçeği sana geliyor alperim 🤍</div>
+
+  <script>
+    function openGift() {
+      document.getElementById("gift_closed").style.display = "none";
+      document.getElementById("hint").style.display = "none";
+      document.getElementById("gift_open").style.display = "block";
+      document.getElementById("pick").style.display = "block";
+      document.getElementById("text").style.display = "block";
+    }
+  </script>
+
+</body>
+</html>
